@@ -1,0 +1,151 @@
+Date,Product,Category,Region,Quantity,Unit Price,Sales
+2026-01-01,Notebook,Stationery,East,4,73.34,293.36
+2026-01-01,Notebook,Stationery,North,3,85.43,256.29
+2026-01-02,Desk,Furniture,East,3,13108.29,39324.87
+2026-01-09,Desk,Furniture,West,4,10983.51,43934.04
+2026-01-10,Pen Pack,Stationery,East,3,120.42,361.26
+2026-01-11,Laptop,Electronics,South,1,55292.39,55292.39
+2026-01-12,Water Bottle,Accessories,North,3,420.12,1260.36
+2026-01-15,Pen Pack,Stationery,North,5,121.18,605.9
+2026-01-20,Headphones,Electronics,South,4,2459.09,9836.36
+2026-01-23,Pen Pack,Stationery,North,5,111.34,556.7
+2026-01-24,Water Bottle,Accessories,West,2,419.18,838.36
+2026-01-26,Pen Pack,Stationery,South,4,122.76,491.04
+2026-02-08,Office Chair,Furniture,West,5,8108.94,40544.7
+2026-02-08,Headphones,Electronics,East,2,2623.74,5247.48
+2026-02-09,Smartphone,Electronics,East,3,20917.34,62752.02
+2026-02-11,Smartphone,Electronics,East,4,21567.23,86268.92
+2026-02-11,Desk,Furniture,East,5,11988.28,59941.4
+2026-02-13,Smartphone,Electronics,East,5,21513.87,107569.35
+2026-02-16,Desk,Furniture,North,1,11145.28,11145.28
+2026-02-16,Pen Pack,Stationery,North,1,127.84,127.84
+2026-02-17,Desk,Furniture,West,2,11722.95,23445.9
+2026-02-20,Water Bottle,Accessories,North,5,407.51,2037.55
+2026-02-22,Laptop,Electronics,North,5,51163.91,255819.55
+2026-02-23,Headphones,Electronics,South,3,2385.96,7157.88
+2026-02-24,Laptop,Electronics,North,2,51604.37,103208.74
+2026-02-26,Smartphone,Electronics,South,3,20021.67,60065.01
+2026-02-27,Notebook,Stationery,West,2,79.97,159.94
+2026-03-04,Headphones,Electronics,West,4,2746.55,10986.2
+2026-03-07,Laptop,Electronics,West,2,55998.94,111997.88
+2026-03-08,Laptop,Electronics,East,1,56379.93,56379.93
+2026-03-09,Laptop,Electronics,West,3,59374.74,178124.22
+2026-03-12,Pen Pack,Stationery,West,5,114.68,573.4
+2026-03-16,Water Bottle,Accessories,South,3,419.03,1257.09
+2026-03-17,Laptop,Electronics,North,5,52778.99,263894.95
+2026-03-18,Desk,Furniture,West,3,12245.47,36736.41
+2026-03-19,Office Chair,Furniture,South,2,6768.09,13536.18
+2026-03-21,Notebook,Stationery,South,2,76.05,152.1
+2026-03-25,Office Chair,Furniture,West,2,7809.49,15618.98
+2026-03-29,Water Bottle,Accessories,East,4,435.93,1743.72
+2026-03-30,Smartphone,Electronics,North,4,22524.05,90096.2
+2026-03-31,Notebook,Stationery,South,5,73.46,367.3
+2026-04-11,Laptop,Electronics,North,3,52285.33,156855.99
+2026-04-12,Smartphone,Electronics,North,4,24153.53,96614.12
+2026-04-24,Laptop,Electronics,East,5,58943.15,294715.75
+2026-04-25,Laptop,Electronics,North,5,55940.96,279704.8
+2026-04-29,Water Bottle,Accessories,North,4,481.1,1924.4
+2026-05-03,Pen Pack,Stationery,West,2,112.8,225.6
+2026-05-06,Laptop,Electronics,South,3,51896.52,155689.56
+2026-05-07,Pen Pack,Stationery,West,4,130.0,520.0
+2026-05-09,Laptop,Electronics,South,1,49702.77,49702.77
+2026-05-10,Headphones,Electronics,South,3,2367.39,7102.17
+2026-05-11,Desk,Furniture,East,4,12374.39,49497.56
+2026-05-13,Office Chair,Furniture,West,5,8184.77,40923.85
+2026-05-14,Notebook,Stationery,South,2,77.69,155.38
+2026-05-14,Headphones,Electronics,North,5,2678.11,13390.55
+2026-05-15,Desk,Furniture,East,1,11149.62,11149.62
+2026-05-16,Headphones,Electronics,West,4,2255.77,9023.08
+2026-05-18,Headphones,Electronics,East,2,2587.85,5175.7
+2026-05-18,Pen Pack,Stationery,South,2,130.0,260.0
+2026-05-18,Smartphone,Electronics,South,1,22118.43,22118.43
+2026-05-19,Smartphone,Electronics,East,4,23538.19,94152.76
+2026-05-21,Laptop,Electronics,East,3,50618.81,151856.43
+2026-05-22,Water Bottle,Accessories,West,5,453.0,2265.0
+2026-05-23,Notebook,Stationery,South,2,82.99,165.98
+2026-05-30,Office Chair,Furniture,West,5,7238.98,36194.9
+2026-06-03,Office Chair,Furniture,South,2,7798.49,15596.98
+2026-06-09,Desk,Furniture,East,5,12622.8,63114.0
+2026-06-10,Water Bottle,Accessories,East,5,488.11,2440.55
+2026-06-15,Smartphone,Electronics,North,4,22664.11,90656.44
+2026-06-17,Headphones,Electronics,South,3,2278.76,6836.28
+2026-06-23,Pen Pack,Stationery,North,2,116.56,233.12
+2026-06-25,Desk,Furniture,South,4,12789.25,51157.0
+2026-06-26,Pen Pack,Stationery,East,3,110.9,332.7
+2026-06-28,Notebook,Stationery,South,1,75.53,75.53
+2026-07-02,Laptop,Electronics,West,1,58191.26,58191.26
+2026-07-03,Pen Pack,Stationery,South,2,111.62,223.24
+2026-07-04,Smartphone,Electronics,East,5,23408.95,117044.75
+2026-07-06,Laptop,Electronics,West,1,59117.66,59117.66
+2026-07-07,Laptop,Electronics,West,3,55594.55,166783.65
+2026-07-08,Desk,Furniture,North,5,11285.14,56425.7
+2026-07-10,Headphones,Electronics,North,5,2606.06,13030.3
+2026-07-12,Desk,Furniture,West,3,12605.07,37815.21
+2026-07-18,Office Chair,Furniture,West,4,8083.52,32334.08
+2026-07-20,Water Bottle,Accessories,South,3,411.53,1234.59
+2026-07-21,Pen Pack,Stationery,West,5,109.83,549.15
+2026-07-21,Laptop,Electronics,West,2,49539.5,99079.0
+2026-07-21,Laptop,Electronics,South,3,52846.69,158540.07
+2026-07-27,Smartphone,Electronics,West,5,23844.35,119221.75
+2026-07-31,Pen Pack,Stationery,South,4,125.9,503.6
+2026-08-03,Smartphone,Electronics,East,5,20318.29,101591.45
+2026-08-06,Headphones,Electronics,North,3,2719.17,8157.51
+2026-08-07,Smartphone,Electronics,North,5,20646.59,103232.95
+2026-08-08,Headphones,Electronics,North,2,2584.74,5169.48
+2026-08-09,Smartphone,Electronics,West,1,20171.73,20171.73
+2026-08-10,Water Bottle,Accessories,West,5,480.12,2400.6
+2026-08-10,Desk,Furniture,West,1,11105.39,11105.39
+2026-08-11,Office Chair,Furniture,South,2,6791.99,13583.98
+2026-08-14,Smartphone,Electronics,South,5,19817.3,99086.5
+2026-08-14,Smartphone,Electronics,North,1,21296.24,21296.24
+2026-08-15,Notebook,Stationery,South,5,87.57,437.85
+2026-08-17,Smartphone,Electronics,North,3,21326.8,63980.4
+2026-08-18,Desk,Furniture,North,5,13152.42,65762.1
+2026-08-18,Office Chair,Furniture,South,1,7085.7,7085.7
+2026-08-19,Pen Pack,Stationery,West,3,125.45,376.35
+2026-08-22,Pen Pack,Stationery,North,4,117.58,470.32
+2026-08-26,Pen Pack,Stationery,South,1,125.4,125.4
+2026-08-28,Office Chair,Furniture,West,1,7347.39,7347.39
+2026-08-29,Office Chair,Furniture,North,3,7056.56,21169.68
+2026-08-31,Headphones,Electronics,East,1,2615.58,2615.58
+2026-08-31,Water Bottle,Accessories,West,1,411.58,411.58
+2026-09-03,Water Bottle,Accessories,North,3,412.73,1238.19
+2026-09-03,Desk,Furniture,South,1,12280.74,12280.74
+2026-09-03,Notebook,Stationery,North,1,85.35,85.35
+2026-09-04,Pen Pack,Stationery,South,1,112.57,112.57
+2026-09-05,Pen Pack,Stationery,South,1,112.02,112.02
+2026-09-08,Desk,Furniture,North,1,11896.68,11896.68
+2026-09-08,Pen Pack,Stationery,North,1,131.09,131.09
+2026-09-10,Laptop,Electronics,South,2,57950.56,115901.12
+2026-09-11,Smartphone,Electronics,South,3,22986.29,68958.87
+2026-09-14,Smartphone,Electronics,North,5,20468.08,102340.4
+2026-09-15,Headphones,Electronics,West,5,2283.03,11415.15
+2026-09-15,Office Chair,Furniture,North,2,7507.1,15014.2
+2026-09-17,Office Chair,Furniture,East,5,8064.8,40324.0
+2026-09-17,Desk,Furniture,East,5,11381.31,56906.55
+2026-09-17,Desk,Furniture,East,2,13157.86,26315.72
+2026-09-19,Notebook,Stationery,West,2,84.37,168.74
+2026-09-20,Pen Pack,Stationery,South,2,126.17,252.34
+2026-09-20,Headphones,Electronics,South,1,2742.54,2742.54
+2026-09-21,Water Bottle,Accessories,North,2,489.12,978.24
+2026-09-22,Laptop,Electronics,East,2,59960.84,119921.68
+2026-09-22,Desk,Furniture,North,4,11918.15,47672.6
+2026-09-30,Notebook,Stationery,South,2,81.81,163.62
+2026-10-02,Headphones,Electronics,South,3,2541.39,7624.17
+2026-10-09,Office Chair,Furniture,West,4,8109.39,32437.56
+2026-10-09,Office Chair,Furniture,West,3,8217.19,24651.57
+2026-10-12,Laptop,Electronics,West,3,57005.65,171016.95
+2026-10-13,Notebook,Stationery,West,3,83.12,249.36
+2026-10-13,Laptop,Electronics,South,1,56388.49,56388.49
+2026-10-14,Smartphone,Electronics,South,1,22359.04,22359.04
+2026-10-14,Office Chair,Furniture,North,4,6955.7,27822.8
+2026-10-23,Water Bottle,Accessories,East,3,469.5,1408.5
+2026-10-24,Water Bottle,Accessories,East,1,480.6,480.6
+2026-10-27,Office Chair,Furniture,South,1,6796.74,6796.74
+2026-11-09,Notebook,Stationery,North,2,83.05,166.1
+2026-11-13,Office Chair,Furniture,West,4,7770.6,31082.4
+2026-11-15,Smartphone,Electronics,West,1,21922.65,21922.65
+2026-11-22,Smartphone,Electronics,West,2,24072.57,48145.14
+2026-11-22,Notebook,Stationery,West,1,84.81,84.81
+2026-11-23,Notebook,Stationery,West,1,78.03,78.03
+2026-11-26,Desk,Furniture,South,4,10917.54,43670.16
