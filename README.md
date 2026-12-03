@@ -86,3 +86,8 @@ GitHub: https://github.com/Jothikamahesh
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+
+## 📸 Dashboard Preview
+
+![Retail Sales Analytics Dashboard](dashboard.png)
